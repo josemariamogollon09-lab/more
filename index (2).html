@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Login estilo red social</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+/* LADO IZQUIERDO */
+.left {
+    width: 500px;
+    margin-right: 60px;
+}
+
+.left h1 {
+    color: #1877f2;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.left p {
+    font-size: 24px;
+}
+
+/* LADO DERECHO */
+.right {
+    background: white;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid #1877f2;
+    box-shadow: 0 0 3px #1877f2;
+}
+
+/* BOTÓN LOGIN */
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    background-color: #1877f2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    background-color: #166fe5;
+}
+
+/* LINK */
+.link {
+    display: block;
+    margin: 12px 0;
+    color: #1877f2;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* DIVISOR */
+hr {
+    margin: 20px 0;
+    border: 1px solid #ddd;
+}
+
+/* BOTÓN CREAR */
+.btn-create {
+    background-color: #42b72a;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-create:hover {
+    background-color: #36a420;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+    padding: 20px;
+}
+
+.footer a {
+    margin: 0 5px;
+    color: #777;
+    text-decoration: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="main">
+
+    <!-- IZQUIERDA -->
+    <div class="left">
+        <h1>facebook</h1>
+        <p>
+            Facebook te ayuda a comunicarte y compartir con las personas
+            que forman parte de tu vida.
+        </p>
+    </div>
+
+    <!-- DERECHA -->
+    <div class="right">
+        <form>
+            <input type="text" placeholder="Correo electrónico o número de teléfono">
+            <input type="password" placeholder="Contraseña">
+
+            <button class="btn-login">Iniciar sesión</button>
+
+            <a href="#" class="link">¿Olvidaste tu contraseña?</a>
+
+            <hr>
+
+            <button type="button" class="btn-create">Crear cuenta nueva</button>
+        </form>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>
+        Español · English (US) · Português (Brasil) · Français (France)
+    </p>
+    <br>
+    <p>
+        Registrarte · Iniciar sesión · Messenger · Privacidad · Condiciones
+    </p>
+</div>
+
+</body>
+</html>
